@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <style>
+        .div-tag {
+            background: linear-gradient(45deg, red, yellow, pink);
+            animation: wave 2s ease infinite, morph 2s ease infinite;
+            padding: 10px;
+            background-size: 300% 300%;
+            border-radius: 30px;
+            font-size: 20px;
+        }
+
+        .container {
+            background: linear-gradient(45deg, blue, green, orange, yellow);
+            background-size: 100% 100%;
+            background-image: url('nani.jpg');
+            padding: 30px;
+            border-radius: 30px;
+            font-size: 20px;
+            animation: wave 2s ease infinite, morph 2s ease infinite;
+
+
+
+
+
+        }
+
+        @keyframes wave {
+            0% {
+                background-position: 0% 50%;
+            }
+
+            50% {
+                background-position: 100% 50%;
+            }
+
+            100% {
+                background-position: 0% 50%;
+            }
+        }
+
+        @keyframes morph {
+            0% {
+                border-radius: 0% 50%;
+            }
+
+            50% {
+                border-radius: 100% 50%;
+            }
+
+            100% {
+                border-radius: 0% 50%;
+            }
+        }
+    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <div class="container">
+        <p class="para">para 1</p>
+        <p class="para">para 2</p>
+        <p class="para">para 3</p>
+        <p class="para">para 4</p>
+        <p class="para">para 5</p>
+        <p class="para">para 6</p>
+        <p class="para">para 7</p>
+        <p class="para">para 8</p>
+        <p class="para">para 9</p>
+    </div>
+    <div class="div-tag">
+        <p>this is the paragraph</p>
+    </div>
+</body>
+
+</html>
